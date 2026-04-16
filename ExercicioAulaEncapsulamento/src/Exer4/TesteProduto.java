@@ -1,0 +1,23 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
+package Exer4;
+
+/**
+ *
+ * @author Admin
+ */
+public class TesteProduto {
+    public static void main(String [] args){
+        
+        Produto p1 = new Produto();
+        
+        p1.setNome("Bola de Volei");
+        p1.setPreco(-20);
+        p1.setQuantidade(100);
+        
+        p1.Info();
+    }
+    
+}
